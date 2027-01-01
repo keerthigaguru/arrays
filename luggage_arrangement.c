@@ -1,3 +1,10 @@
+/*
+ * Problem Statement:
+ * In a baggage room, luggage is arranged based on weight.
+ * Write a C program that reads the weight of each luggage and
+ * arranges them in descending order of weight.
+ */
+
 #include <stdio.h>
 
 int main()
