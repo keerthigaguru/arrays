@@ -1,3 +1,9 @@
+/*
+ * Problem Statement:
+ * Develop a C program to search for a specific key value
+ * within a set of n values.
+ */
+
 #include <stdio.h>
 
 int linearsearch(int arr[], int n, int key)
