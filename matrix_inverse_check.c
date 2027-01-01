@@ -1,3 +1,9 @@
+/*
+ * Problem Statement:
+ * Write a C program that reads two matrices A and B and verifies
+ * whether B is the inverse of A.
+ */
+
 #include <stdio.h>
 #include <math.h>
 #include <stdlib.h>
