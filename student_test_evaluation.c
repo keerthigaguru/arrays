@@ -1,3 +1,10 @@
+/*
+ * Problem Statement:
+ * Five students attend a test with 4 questions. Write a C program
+ * that reads and evaluates their responses against the answer key,
+ * awarding 10 marks for each correct answer.
+ */
+
 #include <stdio.h>
 
 int main()
