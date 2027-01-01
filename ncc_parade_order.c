@@ -1,3 +1,10 @@
+/*
+ * Problem Statement:
+ * In an NCC parade, students march in according to their roll numbers.
+ * Write a C program that receives the marching in order and determines
+ * the marching out order, which is the reverse of the initial order.
+ */
+
 #include <stdio.h>
 
 int main()
